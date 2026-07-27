@@ -1,9 +1,8 @@
 {
   "name": "my-assignment",
   "version": "0.1.0",
-  "private": true,
-  
-  "homepage": "https://sfaisal-sy.github.io/Multi-Components"
+  "private": true,  
+  "homepage": "https://sfaisal-sy.github.io/Multi-Components",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
