@@ -1,0 +1,13 @@
+.hero-section {
+
+    
+    display: flex;
+    flex-wrap: wrap;
+
+    border: 4px solid rgb(77, 198, 202);
+}
+
+.heroimg {
+    width: 100%;
+    height:85vh;
+} 

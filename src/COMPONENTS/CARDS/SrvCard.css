@@ -1,0 +1,14 @@
+.card{
+    text-align: center;
+    color: antiquewhite;
+    margin-bottom: 2em;
+    
+}
+
+
+.imgcard {
+    width: 290px;
+    height: 400px;
+    margin: 4px;
+    border-radius: 20px;
+}

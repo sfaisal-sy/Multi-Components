@@ -1,0 +1,12 @@
+.aboutsection {
+    text-align: center;
+    color: antiquewhite;
+}
+
+.aboutpara {
+    /* border: 2px solid red; */
+    width: 900px;
+    margin: 2px auto;
+    font-size: large;
+
+}
